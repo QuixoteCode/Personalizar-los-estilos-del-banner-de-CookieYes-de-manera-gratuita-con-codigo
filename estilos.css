@@ -1,0 +1,23 @@
+/* 
+    Reemplacese "#004059" y "#66A630" por los colores que se deseen.
+    CookieYes usa estilos inline por lo que es necesario el uso de "!important" para sobreescribirlos
+*/
+.cky-btn-customize {
+    color: #004059 !important;
+    border-color: #004059 !important;
+}
+
+.cky-btn-reject,
+.cky-btn-accept,
+.cky-btn-preferences {
+    background-color: #004059 !important;
+    border-color: #004059 !important;
+}
+
+.cky-always-active {
+    color: #66A630 !important;
+}
+
+.cky-btn-revisit-wrapper {
+    background-color: #004059 !important;
+}
